@@ -22,6 +22,7 @@
 | [systems/forge-tech.md](./systems/forge-tech.md) | Техническая спецификация ForgeSystem |
 | [systems/seasons.md](./systems/seasons.md) | Концепция сезонов (SPEC, предложения отделены от утверждённых решений) |
 | [systems/awakening.md](./systems/awakening.md) | «Пробуждение мира»: Печати и глобальная сложность PvE |
+| [systems/nations.md](./systems/nations.md) | Народы и Адаптация — мастер-документ 2.0 (актуальные согласования, архив наработок, SPEC) |
 
 ## Исходники отдельных компонентов
 
